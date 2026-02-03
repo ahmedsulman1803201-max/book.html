@@ -1,0 +1,114 @@
+*{
+
+font-family: cursive;
+}
+
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+.ul li{
+display: flex;
+list-style: none;
+margin-right: 15px;
+text-align: center;
+}
+.ul{
+    display: flex;
+text-align: center;
+}
+.button button{
+    margin-right: 10px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    background-color: rgb(83, 145, 83);
+
+}
+.carousel-inner img{
+    height: 700px;
+}
+.head1{
+    text-align: center;
+}
+.para{
+margin-right: 20px;
+    width: 265px;
+height: 200px;
+border: 2px dotted #020202;
+border-radius: 20px;
+text-align: center;
+}
+.img{
+    width: 267px;
+    height: 250px;
+    margin-bottom: 1px;
+    border-radius: 25px;
+}
+
+
+.fa-twitter{
+    color: rgb(204, 150, 32);
+}
+.fa-google{
+    color: rgb(197, 241, 0);
+}
+
+.fa-youtube{
+    color: rgb(151, 11, 58);
+}
+
+.fa-instagram{
+    color: rgb(218, 35, 66);
+}
+.fa-facebook{
+    color: rgb(5, 8, 189);
+}
+.fa-linkedin{
+    color: rgb(0, 63, 146);
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+}
+.firstchild{
+        flex-direction: column;
+
+}
+.footer{
+background-color: forestgreen;
+
+}
+
+.aboutimg{
+    margin-left: 730px;
+
+}
+.headabout{
+    text-align: center;
+}
+.parabook{
+    text-align: center;
+}
+
+
+.caatlogo{
+     margin-left: 730px;
+   
+}
+.aboutdiv{
+    text-align: center;
+}
+.headcontact{
+    text-align: center;
+}
+.contactlogo{
+         margin-left: 730px;
+
+}
+.form{
+    text-align: center;
+}
